@@ -102,7 +102,6 @@
       }
     }
 
-
     /* ══════════════════════════════════════
        PRELOADER — РУСИФИЦИРОВАННАЯ ВЕРСИЯ (ОПТИМИЗИРОВАННАЯ)
     ══════════════════════════════════════ */
@@ -403,7 +402,6 @@ SCHEMA.ORG — СТРУКТУРИРОВАННЫЕ ДАННЫЕ ДЛЯ ПОИСК
 </head>
 <body>
 
-
 <!-- ════════════════════════════════════════════════════════════
 PRELOADER / INTRO SCREEN — РУСИФИЦИРОВАННЫЙ
 ════════════════════════════════════════════════════════════ -->
@@ -646,7 +644,7 @@ CASES
 </section>
 
 <!-- ════════════════════════════════════════════════════════════
-DIGITAL FOOTPRINT — С CANVAS-АНИМАЦИЕЙ
+DIGITAL FOOTPRINT — ОБЛАКО СВЯЗЕЙ (заменено)
 ════════════════════════════════════════════════════════════ -->
 <section class="section section--dark" id="metrics">
   <div class="section-bg" style="background-image: url('assets/metrics-network.svg'); opacity:0.05;"></div>
@@ -655,91 +653,57 @@ DIGITAL FOOTPRINT — С CANVAS-АНИМАЦИЕЙ
     <h2 class="section-title" id="metricsTitle">Цифровой <span class="highlight">след</span></h2>
     <p class="section-sub" id="metricsSub">Реальные результаты, измеряемые в цифрах</p>
 
-    <div class="metrics-grid" id="metricsCloud">
-      <svg class="metrics-grid__connections" aria-hidden="true"></svg>
-      <div class="metric-node metric-node--feature" data-delay="0">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">14+</span>
-          <span class="metric-node__label" id="n1">лет опыта</span>
-        </div>
+    <div class="metrics-cloud" id="metricsCloud">
+      <svg class="cloud-lines" aria-hidden="true"></svg>
+
+      <!-- узлы расположены вручную для красивой композиции -->
+      <div class="cloud-node" style="--tx:10%; --ty:5%;" data-delay="0">
+        <span class="cloud-number">14+</span>
+        <span class="cloud-label">лет опыта</span>
       </div>
-      <div class="metric-node metric-node--feature" data-delay="1">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">2+ млрд</span>
-          <span class="metric-node__label" id="n2">оборот (₽)</span>
-        </div>
+      <div class="cloud-node" style="--tx:45%; --ty:2%;" data-delay="1">
+        <span class="cloud-number">2+ млрд</span>
+        <span class="cloud-label">оборот (₽)</span>
       </div>
-      <div class="metric-node" data-delay="2">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">100+</span>
-          <span class="metric-node__label" id="n3">брендов</span>
-        </div>
+      <div class="cloud-node" style="--tx:78%; --ty:8%;" data-delay="2">
+        <span class="cloud-number">100+</span>
+        <span class="cloud-label">брендов</span>
       </div>
-      <div class="metric-node" data-delay="3">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">15 000+</span>
-          <span class="metric-node__label" id="n4">SKU</span>
-        </div>
+      <div class="cloud-node" style="--tx:25%; --ty:25%;" data-delay="3">
+        <span class="cloud-number">15 000+</span>
+        <span class="cloud-label">SKU</span>
       </div>
-      <div class="metric-node" data-delay="4">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">1 300+</span>
-          <span class="metric-node__label" id="n5">дилеров</span>
-        </div>
+      <div class="cloud-node" style="--tx:65%; --ty:28%;" data-delay="4">
+        <span class="cloud-number">1 300+</span>
+        <span class="cloud-label">дилеров</span>
       </div>
-      <div class="metric-node" data-delay="5">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">+30%</span>
-          <span class="metric-node__label" id="n6">рост лидов</span>
-        </div>
+      <div class="cloud-node" style="--tx:5%; --ty:50%;" data-delay="5">
+        <span class="cloud-number">+30%</span>
+        <span class="cloud-label">рост лидов</span>
       </div>
-      <div class="metric-node" data-delay="6">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">+310</span>
-          <span class="metric-node__label" id="n7">пунктов ИКС</span>
-        </div>
+      <div class="cloud-node" style="--tx:45%; --ty:45%;" data-delay="6">
+        <span class="cloud-number">+310</span>
+        <span class="cloud-label">пунктов ИКС</span>
       </div>
-      <div class="metric-node" data-delay="7">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">+20%</span>
-          <span class="metric-node__label" id="n8">рост продаж</span>
-        </div>
+      <div class="cloud-node" style="--tx:80%; --ty:55%;" data-delay="7">
+        <span class="cloud-number">+20%</span>
+        <span class="cloud-label">рост продаж</span>
       </div>
-      <div class="metric-node" data-delay="8">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">40+</span>
-          <span class="metric-node__label" id="n9">магазинов</span>
-        </div>
+      <div class="cloud-node" style="--tx:15%; --ty:75%;" data-delay="8">
+        <span class="cloud-number">40+</span>
+        <span class="cloud-label">магазинов</span>
       </div>
-      <div class="metric-node" data-delay="9">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">300+</span>
-          <span class="metric-node__label" id="n10">сотрудников</span>
-        </div>
+      <div class="cloud-node" style="--tx:55%; --ty:78%;" data-delay="9">
+        <span class="cloud-number">300+</span>
+        <span class="cloud-label">сотрудников</span>
       </div>
-      <div class="metric-node" data-delay="10">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">6+ млн</span>
-          <span class="metric-node__label" id="n11">бюджет</span>
-        </div>
+      <div class="cloud-node" style="--tx:88%; --ty:80%;" data-delay="10">
+        <span class="cloud-number">6+ млн</span>
+        <span class="cloud-label">бюджет</span>
       </div>
-      <div class="metric-node" data-delay="11">
-        <span class="metric-node__pulse"></span>
-        <div class="metric-node__inner">
-          <span class="metric-node__number">AI</span>
-          <span class="metric-node__label" id="n12">внедрение</span>
-        </div>
+      <div class="cloud-node" style="--tx:40%; --ty:92%;" data-delay="11">
+        <span class="cloud-number">AI</span>
+        <span class="cloud-label">внедрение</span>
       </div>
     </div>
   </div>
@@ -985,18 +949,18 @@ BACK TO TOP
   })();
 </script>
 
-<!-- ═══ СКРИПТ ДЛЯ CANVAS-АНИМАЦИИ ═══ -->
+<!-- ═══ СКРИПТ ДЛЯ CANVAS-АНИМАЦИИ (удалён, если не используется, но оставим для совместимости) ═══ -->
 <script>
   (function initParticlesCanvas() {
     const container = document.getElementById('metrics-canvas-container');
     if (!container) {
-      console.warn('⚠️ metrics-canvas-container не найден');
+      // console.warn('⚠️ metrics-canvas-container не найден');
       return;
     }
     
     const canvas = document.getElementById('metrics-canvas');
     if (!canvas) {
-      console.warn('⚠️ metrics-canvas не найден');
+      // console.warn('⚠️ metrics-canvas не найден');
       return;
     }
     
@@ -1070,7 +1034,7 @@ BACK TO TOP
         animationId = null;
       }
       drawParticles();
-      console.log('✅ Canvas-анимация запущена, частиц:', particles.length);
+      // console.log('✅ Canvas-анимация запущена, частиц:', particles.length);
     }
     
     // Запуск
@@ -1106,10 +1070,9 @@ BACK TO TOP
     }, { threshold: 0.05 });
     intersectionObserver.observe(container);
     
-    console.log('✅ Canvas-анимация инициализирована');
+    // console.log('✅ Canvas-анимация инициализирована');
   })();
 </script>
-
 
 <script src="script.js" defer></script>
 
