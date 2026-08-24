@@ -334,3 +334,66 @@ body{
   .cloud-node .cloud-number { font-size: 0.8rem; }
   .cloud-node .cloud-label { font-size: 0.4rem; }
 }
+@media (max-width: 768px) {
+  .metrics-cloud {
+    min-height: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 1.8rem;
+  }
+  
+  .cloud-lines {
+    display: none;
+  }
+  
+  .cloud-node {
+    position: relative;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 14px;
+    padding: 8px 4px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: scale(0.9) !important;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  }
+  
+  .cloud-node.visible {
+    opacity: 1;
+    transform: scale(1) !important;
+  }
+  
+  .cloud-node .cloud-number {
+    font-size: 0.85rem;
+  }
+  
+  .cloud-node .cloud-label {
+    font-size: 0.45rem;
+    letter-spacing: 0.04em;
+  }
+}
+
+@media (max-width: 480px) {
+  .metrics-cloud {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  
+  .cloud-node .cloud-number {
+    font-size: 0.7rem;
+  }
+  
+  .cloud-node .cloud-label {
+    font-size: 0.4rem;
+  }
+}
